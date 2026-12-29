@@ -1,0 +1,39 @@
+name: 题目与解析纠错
+description: 反馈题干、选项、推导、答案或图表中的问题
+title: "[题目] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这是公开反馈区。请只提供定位问题所需的题号和文字，截图请遮盖个人信息。无需上传学习记录或整本习题册。
+  - type: input
+    id: question
+    attributes:
+      label: 题目位置
+      description: 可填题库编号，或习题册页码、题号和小问
+      placeholder: PS26-02-05，原书第 3 页第 5 题
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: 问题出在哪里
+      options:
+        - 原题与题目条件
+        - 速练选项或判分
+        - 解析步骤或答案
+        - 图表或公式排版
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 具体问题
+      description: 请说明你看到的内容和疑问。速练的选项会打乱，请写出选项内容。
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 你的推导或修正建议

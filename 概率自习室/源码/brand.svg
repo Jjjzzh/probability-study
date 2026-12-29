@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88" fill="none" role="img" aria-label="概率自习室">
+<rect width="88" height="88" rx="23" fill="#5355DA"/>
+<path d="M15 28Q29 24 44 35Q59 24 73 28V65Q59 61 44 70Q29 61 15 65Z" fill="#BCBFFF"/>
+<path d="M18 22C27 21 36 24 42 30V64C35 58 26 56 18 57Z" fill="#fff"/>
+<path d="M46 30C52 24 61 21 70 22V57C62 56 53 58 46 64Z" fill="#fff"/>
+<path d="M25 46Q31 44 33 38L37 43" stroke="#5457D9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M53 42L58 34L63 37" stroke="#5457D9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M45 8C46.5 15 48 16.5 55 18C48 19.5 46.5 21 45 28C43.5 21 42 19.5 35 18C42 16.5 43.5 15 45 8" fill="#FDD879"/></svg>

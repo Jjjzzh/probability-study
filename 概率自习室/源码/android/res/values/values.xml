@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">概率自习室</string>
+    <color name="brand">#5355DA</color>
+    <style name="StudyTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:colorAccent">#5355DA</item>
+        <item name="android:windowBackground">#F6F7FC</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:statusBarColor">#F6F7FC</item>
+        <item name="android:navigationBarColor">#F6F7FC</item>
+    </style>
+</resources>

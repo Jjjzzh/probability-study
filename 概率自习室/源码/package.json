@@ -1,0 +1,7 @@
+{
+  "name": "probability-study-2026",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": { "build": "node build.cjs" },
+  "dependencies": { "lucide-static": "1.96.0", "katex": "0.19.4", "markdown-it": "15.2.2" }
+}

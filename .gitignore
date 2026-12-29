@@ -1,0 +1,38 @@
+# Local dependencies and build output
+node_modules/
+__pycache__/
+*.py[cod]
+/tmp/
+/概率自习室/概率自习室.html
+*.apk
+*.aab
+*.apks
+*.idsig
+*.zip
+*.sqlite3-*
+*.log
+local.properties
+.gradle/
+build/
+
+# Local signing material, credentials and progress exports
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.dpapi
+*.mobileprovision
+.env
+.env.*
+**/签名/
+概率自习室-*.json
+study-v1.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

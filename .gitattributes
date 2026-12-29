@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.sqlite3 binary
+docs/index.html linguist-generated=true
+概率自习室/源码/questions.json linguist-generated=true
